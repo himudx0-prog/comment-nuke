@@ -29,7 +29,7 @@
     "@fsvreddit/eslint-config": "^0.1.1",
     "@types/node": "^22.19.7",
     "@types/pluralize": "^0.0.33",
-    "devvit": "0.15.6",
+    "devvit": "1.0.0",
     "eslint": "^10.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vite": "^8.0.0",
